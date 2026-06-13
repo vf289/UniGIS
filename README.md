@@ -1,2 +1,2 @@
-# UniGIS
-Aufgaben und Übungen im Rahmen von UniGIS
+# Übungsbearbeitung
+Schauen wir was kommt
